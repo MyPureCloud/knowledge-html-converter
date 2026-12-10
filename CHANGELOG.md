@@ -1,5 +1,11 @@
 # Change log
 
+## 0.10.4 (2026-12-10)
+
+### Changed:
+
+Updated domutils dependency of sanitize-html to 4.1.2 to resolve high-severity vulnerabilities.
+
 ## 0.10.3 (2026-11-18)
 
 ### Bugfixes:
